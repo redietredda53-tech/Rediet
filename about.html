@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Redda project</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body style="background-color:hsl(207, 68%, 22%);">
+    <div class="main">
+    <h1 class="h11">Redda Page</h1>
+    
+    <nav class="navbar">
+      <div class="menu-toggle" id="menu-toggle">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+        <ul id="menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html" class="active">About</a></li>
+        <li><a href="skils.html">Skills</a></li>
+        <li><a href="project.html">Projects</a></li>
+        <li><a href="educat-Bg.html">EducationalBg</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+    <main>
+        <h2 class="h22" id="h22">This is About Page</h2>
+        <div class="ad">
+        <p class="p1">Hello! My name is <strong>Rediet Elias</strong>, and I am a 22-year-old Computer Science student 
+at Wolayta Sodo University. Since I was a child, I have always been fascinated by computers—how
+  they work, how they connect people, and
+  how they can be used to create amazing things. My passion for technology and creativity   inspired me to study Computer Science and start learning coding.
+I enjoy exploring everything related to computers, from programming to designing and even drawing 
+creative ideas. Right now, I am focusing on improving my coding skills and learning new technologies
+ that can help me grow as a developer.
+My dream is to become a skilled programmer who can solve real-world problems through innovation and 
+logic. I believe technology has the power to make life easier and better, and I want to be part of that change.
+Every day, I challenge myself to learn something new, practice coding, and build projects that reflect
+ my growth. I am passionate, curious, and always ready to face challenges in my field. My goal is to use
+  my knowledge and creativity to develop useful software solutions that can make a difference
+        </p>
+        </div>
+    </main>
+     </div>
+  <footer class="ff">
+    <p>© 2025 Redda Page. All rights reserved.</p>
+  </footer>
+   <script>
+    // Toggle menu for small screens
+    const toggle = document.getElementById('menu-toggle');
+    const menu = document.getElementById('menu');
+
+    toggle.addEventListener('click', () => {
+      menu.classList.toggle('show');
+    });
+  </script>
+</body>
+</html>

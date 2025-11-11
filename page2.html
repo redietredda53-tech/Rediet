@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Highscool Background</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h2 id="hh2">Educational Background Information</h2>
+    <div id="textBox"></div>
+    <button id="bttn"><a href="educat-Bg.html">Back</a></button>
+
+<script>
+  const text = localStorage.getItem("myText");
+
+  if (text) {
+    const p = document.createElement("p");
+    p.textContent = text;
+    document.getElementById("textBox").appendChild(p);
+
+    // clear after showing
+    localStorage.removeItem("myText");
+  }
+</script>
+
+    </script>
+</body>
+</html>

@@ -1,0 +1,9 @@
+//js for education background page
+ document.getElementById("btn1-EdBg").addEventListener("click", function() {
+  localStorage.setItem("myText", " After grade 4, I continued my education at Dilla Kirinchaf Primary School from grade 5 to 8. Here, I developed both academically and personally, learning the importance of Focus, discipline, and consistent effort. I actively participated in Class activities and tried to perform my best in all subjects.In grade 8, I took the Regional Ministry Examination. I worked hard to prepare for This important exam and achieved good grades, which reflected my dedication and effort. Passing the exam successfully allowed me to move confidently into secondary schoolI attended my high school education at Dilla Koffe High School from grade 9 to 12. During my early high school years, especially in grades 9 and 10, I wasn’t very focused on learning, and the COVID-19 pandemic also made the situation more difficult. The education process felt very challenging for me at that time. However, when I reached grades 11 and 12, I decided to work harder and do my best to improve. Through my effort and determination, I was able to pass the national exam successfully, and that achievement helped me to join Wolaita Sodo University, where I am now studying Computer Science I began my primary education at Gedeb Primary School in Gedeo Zone, Gedeb Woreda, where I studied from grade 1 to 4. Those early years helped me build a strong foundation in reading, writing, and arithmetic. The teachers guided me and encouraged my curiosity and interest in learning. now i am 3rd year student");
+      // open Page 2
+      window.location.href = "page2.html";
+ }
+);
+
+ 

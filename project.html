@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Redda project</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<style>
+
+* {
+  box-sizing: border-box;
+}
+#hg{
+   color:#0d1b2a;
+   font-size: 1.8rem;
+   letter-spacing: 1px;
+   font-family:arial;
+}
+.navp a{
+  padding:12px;
+}
+/* PDF Viewer Styling */
+embed, iframe {
+    border: 3px solid #171818;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(172, 175, 175, 0.3);
+    margin-top: 20px;
+    width: 100%;
+    height: 400px;
+}
+</style>
+
+
+<body id="probody">
+  <header class="headerproject">
+    <h1>Redda Page</h1>
+    <nav class="navp">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="skils.html">Skills</a>
+      <a href="projects.html" class="active">Projects</a>
+      <a href="educat-Bg.html">EducationalBG</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+        <h2 class="h22" id="hg">This is project page</h2>
+        <p class="p1" style="color:#1b263b; text-shadow: none;">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Voluptate culpa odio ab labore hic, laboriosam nostrum soluta expedita explicabo repellendus facilis, enim sequi. Dolores, accusantium sint. Omnis vero iusto qui?
+            Lorem ipsum, dolor sit amet consectetur adipisicing elit. Voluptate culpa odio ab labore hic, laboriosam nostrum soluta expedita explicabo repellendus facilis, enim sequi. Dolores, accusantium sint. Omnis vero iusto qui?
+        </p>
+    </main>
+
+  <section class="projects">
+
+    <h2>My Projects</h2>
+
+    <div class="project-grid">
+
+      <div class="project-card">
+        <img src="bank.jpg" alt="Project 1">
+        <h3>Bank Managment System Database </h3>
+        <p>A text-based sorting visualizer built using Python for demonstrating sorting algorithms interactively.</p>
+
+    <div class="pdf-section">
+      <h2>Project Report (PDF)</h2>
+      <p>A Data Base Management System Project on Bank</p>
+      <!-- PDF Viewer -->
+      <embed src="bank.pdf" type="application/pdf" width="100%" height="400px">
+      
+      <!-- Download Button -->
+      <div class="download-btn">
+        <a href="bank.pdf" download> Download PDF</a>
+      </div>
+    </div>
+      </div>
+      <div class="project-card">
+        <img src="eco.jpg" alt="Project 2">
+        <h3>Eco-merse Managment System by using SQL(in database)</h3>
+        <p>An automation script that saves hours of manual browser tasks using Selenium.</p>
+        <div class="pdf-section">
+      <h2>Project Report (PDF)</h2>
+      <p>A Data Base Management System Project on Eco-merse</p>
+      <!-- PDF Viewer -->
+      <embed src="eco.pdf" type="application/pdf" width="100%" height="400px">
+      
+      <!-- Download Button -->
+      <div class="download-btn">
+        <a href="eco.pdf" download> Download PDF</a>
+      </div>
+    </div>
+      </div>
+  <div class="project-card">
+        <img src="p.jpg" alt="Project 3">
+        <h3>Portifolio (this Website)</h3>
+        <p>This is My Personal Website. everything about me are their.</p>
+      </div>
+      <div class="project-card">
+        <img src="calc.jpg" alt="Project 3">
+        <h3>Calculator using Java(on progress)</h3>
+        <p>i created functional calculataor by using by (GUI) concept.</p>
+        <div class="pdf-section">
+      <h2>Project Report (PDF)</h2>
+      <p>Calculator by using Java</p>
+      <!-- PDF Viewer -->
+      <embed src="cal.pdf" type="application/pdf" width="100%" height="400px">
+      
+      <!-- Download Button -->
+      <div class="download-btn">
+        <a href="cal.pdf" download> Download PDF</a>
+      </div>
+    </div>
+    
+      </div>
+      <div class="project-card">
+        <img src="cs.jpg" alt="Project 3">
+        <h3>Cs Website(Networking and Data Communication)</h3>
+        <p>i created simple website about Computer Science every thing are their about CS</p>
+      </div>
+    
+    </div>
+  </section>
+   <script>
+        const fileInput = document.getElementById('fileInput');
+        const pdfViewer = document.getElementById('pdfViewer');
+
+        fileInput.addEventListener('change', () => {
+            const file = fileInput.files[0];
+            if (file) {
+                const fileURL = URL.createObjectURL(file); // Create temporary URL
+                pdfViewer.src = fileURL; // Set src to your selected PDF
+            }
+        });
+        const fileInputs = document.getElementById('fileInputs');
+        const pdfViewers = document.getElementById('pdfViewers');
+
+        fileInputs.addEventListener('change', () => {
+            const file = fileInputs.files[0];
+            if (file) {
+                const fileURLs = URL.createObjectURL(file); // Create temporary URL
+                pdfViewers.src = fileURLs; // Set src to your selected PDF
+            }
+        });
+    </script>
+  <footer>
+    <p>© 2025 Redda Page. All rights reserved.</p>
+  </footer>
+</body>
+</html>
